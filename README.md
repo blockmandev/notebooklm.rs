@@ -1,6 +1,6 @@
 # notebooklm.rs
 
-**Comprehensive Rust CLI & library for Google NotebookLM** — a faithful port of [notebooklm-py](https://github.com/teng-lin/notebooklm-py).
+**Comprehensive Rust CLI & library for Google NotebookLM**
 
 > ⚠️ **Unofficial Library — Use at Your Own Risk**
 > This library uses **undocumented Google APIs** that can change without notice.
